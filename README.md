@@ -53,7 +53,7 @@ Battle Commands
 
 Ideas on what to add to the game for your parts of the project in order of importance
 
--Expand the current number levels meaning adding more story and/or moore puzzle or encounter stages to the game as the current game is somewhat short (this should be simple and how to do it
+-Expand the current number levels meaning adding more story and/or more puzzle or encounter stages to the game as the current game is somewhat short (this should be simple and how to do it
 detailed in code comments)
 
 -Add a buzzer component to add some sound to feedback to the game.
