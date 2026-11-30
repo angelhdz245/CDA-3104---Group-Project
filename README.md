@@ -56,7 +56,7 @@ Ideas on what to add to the game for your parts of the project in order of impor
 -Expand the current number levels meaning adding more story and/or more puzzle or encounter stages to the game as the current game is somewhat short (this should be simple and how to do it
 detailed in code comments)
 
--Add a buzzer component to add some sound to feedback to the game.
+-Add a buzzer component to add some sound feedback to the game.
 
 -Add a lvl system after a battle ends (basically +1 lvl after finishing battle and increasing the player stats) Keep in mind player stats have a cap and HP and MP should not be
 tocuhed (incresed or decreased).
