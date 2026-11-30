@@ -37,8 +37,9 @@ Battle Commands
 
 2) Magic:
     
-Fireball: attacks the enemy it costs mp resource and the dmg is calculated against the enemy m. defense.
-Heal: heals the player it costs mp resource and scales with the player m.atk.
+-Fireball: attacks the enemy it costs mp resource and the dmg is calculated against the enemy m. defense.
+
+-Heal: heals the player it costs mp resource and scales with the player m.atk.
 
 3) Item: 
     
