@@ -65,6 +65,6 @@ tocuhed (incresed or decreased).
 which could be seen as pacifistic run in which you actively avoided battles. Or any other ending and condition you think of.
 
 -Add game states or spells they would have be simple ones but even simple spells or states like say "Vigorize" or some other name you can think of that effectively adds a 1 or 2 turn
-temporary increase in attack attribute of the the player and increase strategic depth.
+temporary increase in the attack attribute of the the player can increase strategic depth.
 
-Add any other thing you want or can think of. The ones above are just suggestions.
+-Add any other thing you want or can think of. The ones above are just suggestions.
