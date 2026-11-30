@@ -43,8 +43,9 @@ Battle Commands
 
 3) Item: 
     
-HP potion: restores player hp.
-MP potion: restores player mp.
+-HP potion: restores player hp.
+
+-MP potion: restores player mp.
 
 4) Defend: increases player defense for the next turn.
 
@@ -52,18 +53,18 @@ MP potion: restores player mp.
 
 Ideas on what to add to the game for your parts of the project in order of importance
 
-Expand the current number levels meaning adding more story, puzzle or encounter stages to the game as the current game is somewhat short (this should be simple and how to do it
+-Expand the current number levels meaning adding more story and/or moore puzzle or encounter stages to the game as the current game is somewhat short (this should be simple and how to do it
 detailed in code comments)
 
-Add a buzzer component to add some sound to feedback to the game.
+-Add a buzzer component to add some sound to feedback to the game.
 
-Add a lvl system after a battle ends (basically +1 lvl after finishing battle and increasing the player stats) Keep in mind player stats have a cap and HP and MP should not be
+-Add a lvl system after a battle ends (basically +1 lvl after finishing battle and increasing the player stats) Keep in mind player stats have a cap and HP and MP should not be
 tocuhed (incresed or decreased).
 
-Add different endings for the game depending on different conditions. Like high/max player lvl (basically you didn't avoid battles and leveled up or ending the game at Lvl 1
+-Add different endings for the game depending on different conditions. Like high/max player lvl (basically you didn't avoid battles and leveled up or ending the game at Lvl 1
 which could be seen as pacifistic run in which you actively avoided battles. Or any other ending and condition you think of.
 
-Add game states or spells they would have be simple ones but even simple spells or states like say "Vigorize" or some other name you can think of that effectively adds a 1 or 2 turn
+-Add game states or spells they would have be simple ones but even simple spells or states like say "Vigorize" or some other name you can think of that effectively adds a 1 or 2 turn
 temporary increase in attack attribute of the the player and increase strategic depth.
 
 Add any other thing you want or can think of. The ones above are just suggestions.
